@@ -5,12 +5,12 @@ Welcome to the Juno wiki. This is an effort to comprehensively document most asp
   * Installation
   * Usage
 * Basic Concepts
-  * Expressions
-  * Variables
-    * Mutability
-  * Functions
-    * Recursion
-  * Types
+  * [Expressions](https://github.com/05st/juno/wiki/Expressions)
+  * [Variables](https://github.com/05st/juno/wiki/Variables)
+    * [Mutability](https://github.com/05st/juno/wiki/Mutability)
+  * [Functions](https://github.com/05st/juno/wiki/Functions)
+    * [Recursion](https://github.com/05st/juno/wiki/Recursion)
+  * [Types](https://github.com/05st/juno/wiki/Types)
   * Control Flow
 * Advanced Concepts
   * User Defined Operators
