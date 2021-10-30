@@ -18,4 +18,4 @@ Welcome to the Juno wiki. This is an effort to comprehensively document most asp
   * Defining Modules
   * Controlling Visibility
 * Misc.
-  * Extern Keyword
+  * Foreign Function Interface
