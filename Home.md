@@ -5,13 +5,15 @@ Welcome to the Juno wiki. This is an effort to comprehensively document most asp
   * Installation
   * Usage
 * Basic Concepts
+  * Expressions
   * Variables
     * Mutability
   * Functions
     * Recursion
   * Types
   * Control Flow
-* Defining Types
+* Advanced Concepts
+  * User Defined Operators
   * Algebraic Data Types
     * Pattern Matching
 * Modules
