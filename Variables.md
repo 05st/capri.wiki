@@ -11,4 +11,4 @@ a := 1;
 b := 2;
 a + b; // 3
 ```
-You can also assign to variables (mutate them). Mutability is discussed next.
+You can also assign to variables (mutate them). Mutability is discussed [next](https://github.com/05st/juno/wiki/Mutability).
