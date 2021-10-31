@@ -11,7 +11,7 @@ Welcome to the Juno wiki. This is an effort to comprehensively document most asp
   * [Functions](https://github.com/05st/juno/wiki/Functions)
     * [Recursion](https://github.com/05st/juno/wiki/Recursion)
   * [Types](https://github.com/05st/juno/wiki/Types)
-  * Control Flow
+  * [Control Flow](https://github.com/05st/juno/wiki/Control-Flow)
 * Advanced Concepts
   * User Defined Operators
   * Algebraic Data Types
