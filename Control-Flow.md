@@ -1,4 +1,4 @@
-Juno provides a few control flow expressions/statements. At the moment, they are if expressions, match expressions, and while loops.
+Capri provides a few control flow expressions/statements. At the moment, they are if expressions, match expressions, and while loops.
 ## If Expressions
 If expressions are used to branch control flow based on a condition.
 ```
