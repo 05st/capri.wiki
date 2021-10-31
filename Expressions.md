@@ -1,4 +1,4 @@
-An expression is something that has a value. In Juno, nearly everything is an expression.
+An expression is something that has a value. In Capri, nearly everything is an expression.
 ```
 123
 
