@@ -16,6 +16,7 @@ Welcome to the Juno wiki. This is an effort to comprehensively document most asp
   * User Defined Operators
   * Algebraic Data Types
     * Pattern Matching
+  * Parametric Polymorphism
 * Modules
   * Defining Modules
   * Controlling Visibility
