@@ -1,5 +1,5 @@
-# Juno Wiki
-Welcome to the Juno wiki. This is an effort to comprehensively document most aspects of the Juno programming language. Please open an issue if you feel anything should be changed.
+# Capri Wiki
+Welcome to the Capri wiki. This is an effort to comprehensively document most aspects of the Capri programming language. Please open an issue if you feel anything should be changed.
 ## Table of Contents
 * Getting Started
   * [Installation](https://github.com/05st/juno/wiki/Installation)
