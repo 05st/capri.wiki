@@ -1,4 +1,4 @@
-Juno is a statically typed programming language. So far, we didn't explicitly annotate any functions or variables because it also features type inference.
+Capri is a statically typed programming language. So far, we didn't explicitly annotate any functions or variables because it also features type inference.
 ## Primitive Types
 There are a handful primitive types. All primitive types start with a lowercase letter.
 - `i8` `i16` `i32` `i64` (Signed Integers)
