@@ -12,6 +12,6 @@ fn greet(name) {
 ```
 ## Calling Functions
 ```
-greet("Juno"); // Outputs 'Hello, Juno'
+greet("Capri"); // Outputs 'Hello, Capri'
 addFive(example()); // Evaluates to 128
 ```
