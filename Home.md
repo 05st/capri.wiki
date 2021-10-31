@@ -13,8 +13,8 @@ Welcome to the Capri wiki. This is an effort to comprehensively document most as
   * [Types](https://github.com/05st/capri/wiki/Types)
   * [Control Flow](https://github.com/05st/capri/wiki/Control-Flow)
 * Advanced Concepts
-  * User Defined Operators
-  * Algebraic Data Types
+  * [User Defined Operators](https://github.com/05st/capri/wiki/User-Defined-Operators)
+  * [Algebraic Data Types](https://github.com/05st/capri/wiki/Algebraic-Data-Types)
     * Pattern Matching
   * Parametric Polymorphism
 * Modules
