@@ -16,6 +16,7 @@ Welcome to the Capri wiki. This is an effort to comprehensively document most as
   * [User Defined Operators](https://github.com/05st/capri/wiki/User-Defined-Operators)
   * [Algebraic Data Types](https://github.com/05st/capri/wiki/Algebraic-Data-Types)
     * Pattern Matching
+  * Structs
   * Parametric Polymorphism
 * Modules
   * Defining Modules
