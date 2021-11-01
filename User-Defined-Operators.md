@@ -8,6 +8,7 @@ op infixr 10 ** (base, exp) {
     mut res := 1;
     while exp_ > 0 {
         res = res * base;
+        exp_ = exp_ - 1;
     };
     return res;
 };
