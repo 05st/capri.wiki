@@ -3,6 +3,7 @@ Capri is a statically typed programming language. So far, we didn't explicitly a
 There are a handful primitive types. All primitive types start with a lowercase letter.
 - `i8` `i16` `i32` `i64` (Signed Integers)
 - `u8` `u16` `u32` `u64` (Unsigned Integers)
+- `f32` `f64`
 - `str` `char`
 - `bool` `unit`
 ## Type Annotations
