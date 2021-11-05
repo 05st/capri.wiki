@@ -4,13 +4,13 @@ Defining an operator is similar to defining a function, except you must specify 
 ```
 // Example exponentiation operator
 op infixr 10 ** (base, exp) {
-    mut exp_ := exp;
+    mut count := 0;
     mut res := 1;
-    while exp_ > 0 {
+    while count < exp {
         res = res * base;
-        exp_ = exp_ - 1;
+        count = count + 1;
     };
-    return res;
+    res
 };
 
 // 2 ** 6 = 64

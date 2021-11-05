@@ -3,7 +3,7 @@ Defining your own data types is a key concept in Capri, and many other staticall
 ```
 type IntOrBool = Int(i32) | Bool(bool);
 
-type MaybeStr = Just(str) | Nothing;
+type MaybeStr = Just(str) | Nothing();
 
 type Position = Position(f32, f32);
 type Shape = Circle(Position, f32) | Rectangle(Position, Position);

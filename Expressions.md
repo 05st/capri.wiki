@@ -20,4 +20,4 @@ match xyz {
     // ...
 }
 ```
-By default, code blocks will evaluate to `()` if no result expression is given. The same applies to `else` branches in if-expressions.
+By default, code blocks will evaluate to `()` (the only value with type `unit`) if no result expression is given. The same applies to `else` branches in if-expressions.
