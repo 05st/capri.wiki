@@ -4,7 +4,7 @@ There are a handful primitive types. All primitive types start with a lowercase 
 - `i8` `i16` `i32` `i64` (Signed Integers)
 - `u8` `u16` `u32` `u64` (Unsigned Integers)
 - `f32` `f64`
-- `str` `char`
+- `char`
 - `bool` `unit`
 ## Type Annotations
 Optionally, we can provide explicit type annotations for function and variable declarations.
