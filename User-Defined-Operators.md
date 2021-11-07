@@ -20,7 +20,7 @@ All possible fixities are: `infix` `infixl` `infixr` `prefix` `postfix`. The pre
 For reference, here is a table of built-in operators and their precedence:
 | Operators | Precedence |
 | --------- | ---------- |
-| * /       | 10         |
+| * / %     | 10         |
 | + -       | 5          |
 | > >= < <= | 4          |
 | == !=     | 3          |
